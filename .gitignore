@@ -1,9 +1,201 @@
+# ==============================================================================
+# ROS 2 Build Artifacts
+# ==============================================================================
+# Colcon build output directories
+build/
+install/
+log/
+
+# ==============================================================================
+# IDE and Editor Files
+# ==============================================================================
+# Visual Studio Code
 .vscode/
+
+# JetBrains IDEs (PyCharm, CLion, IntelliJ, etc.)
 .idea/
-*bak/
-ignore_*
-xarm_api/config/xarm_user_params.yaml
-**/old
-xarm_description/config/kinematics/user
+
+# ==============================================================================
+# Python
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
 *.py[cod]
-files__pycache__/
+*$py.class
+
+# Distribution / packaging
+.Python
+*.egg-info/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.pytest_cache/
+
+# ==============================================================================
+# C/C++ Build Artifacts
+# ==============================================================================
+# Compiled object files
+*.o
+*.ko
+*.obj
+*.elf
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (dynamic libraries)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# ==============================================================================
+# CMake
+# ==============================================================================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# ==============================================================================
+# Backup and Temporary Files
+# ==============================================================================
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*bak/
+*.orig
+*.rej
+*.log
+
+# ==============================================================================
+# OS Generated Files
+# ==============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==============================================================================
+# Project-Specific
+# ==============================================================================
+# User-defined files to ignore
+ignore_*
+
+# Old/archived directories
+**/old/
+
+# User-specific xarm configuration
+xarm_api/config/xarm_user_params.yaml
+
+# User-specific kinematics configurations
+xarm_description/config/kinematics/user/
+
+# ==============================================================================
+# Documentation Build Artifacts
+# ==============================================================================
+# Doxygen
+html/
+latex/
+doxygen_sqlite3.db
+
+# Sphinx
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# ==============================================================================
+# ROS/ROS 2 Specific
+# ==============================================================================
+# ROS 1 (if mixed workspace)
+devel/
+devel_isolated/
+
+# rosbag files
+*.bag
+*.bag.active
+
+# rqt GUI cache
+.config/rqt_gui/
+
+# URDF/Xacro generated files (if any)
+*.urdf.xacro.expanded
+
+# ==============================================================================
+# Gazebo
+# ==============================================================================
+.gazebo/
+
+# ==============================================================================
+# Testing and Profiling
+# ==============================================================================
+# Valgrind
+*.memcheck
+*.callgrind
+
+# Google Test
+gtest/
